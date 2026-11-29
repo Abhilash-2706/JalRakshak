@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Droplet, LogOut, MapPin } from 'lucide-react';
 
-const API = 'http://localhost:5000/api';
+const API = 'https://jalrakshak-backend-of8v.onrender.com/api';
 
 const PRIORITY_COLOR: Record<string, string> = {
   LOW: 'bg-green-100 text-green-700',
