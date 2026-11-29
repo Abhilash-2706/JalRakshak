@@ -23,7 +23,7 @@ import {
   Legend,
 } from 'recharts';
 
-const API = 'http://localhost:5000/api';
+const API = 'https://jalrakshak-backend-of8v.onrender.com/api';
 
 const COLORS = [
   '#3b82f6',
