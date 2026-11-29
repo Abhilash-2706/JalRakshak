@@ -6,8 +6,8 @@ import jwt from 'jsonwebtoken';
 
 const prisma = new PrismaClient();
 const app = express();
-const port = 5000;
-const JWT_SECRET = 'jalrakshak_secret_2026';
+const port = process.env.PORT || 5000;
+const JWT_SECRET = process.env.JWT_SECRET || 'temporary-demo-secret';
 
 app.use(cors());
 app.use(express.json());
@@ -164,6 +164,6 @@ app.put('/api/notifications/:id/read', async (req: any, res: any) => {
   }
 });
 
-app.listen(port, () => {
-  console.log(`✅ JalRakshak Backend running at http://localhost:${port}`);
+app.listen(Number(port), '0.0.0.0', () => {
+  console.log(`JalRakshak Backend running on port ${port}`);
 });
