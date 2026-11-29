@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Droplet, AlertTriangle, CheckCircle } from 'lucide-react';
 
-const API = 'http://localhost:5000/api';
+const API = 'https://jalrakshak-backend-of8v.onrender.com/api';
 
 const STEPS = ['Leak Info', 'Location', 'Submit'];
 
