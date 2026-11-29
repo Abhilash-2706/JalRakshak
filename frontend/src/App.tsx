@@ -6,7 +6,8 @@ import ReportLeak from './pages/ReportLeak';
 import OfficerDashboard from './pages/OfficerDashboard';
 import AdminDashboard from './pages/AdminDashboard';
 import TrackComplaint from './pages/TrackComplaint';
-import { Droplet, MapPin, Phone, AlertTriangle } from 'lucide-react';
+import { Droplet, MapPin,  AlertTriangle } from 'lucide-react';
+import type {ReactElement}from 'react';
 
 function LandingPage() {
   const stats = [
@@ -104,7 +105,7 @@ function LandingPage() {
   );
 }
 
-function ProtectedRoute({ children, roles }: { children: JSX.Element, roles: string[] }) {
+function ProtectedRoute({ children, roles }: { children: ReactElement, roles: string[] }) {
   const userStr = localStorage.getItem('user');
   if (!userStr) return <Navigate to="/login" replace />;
   const user = JSON.parse(userStr);
