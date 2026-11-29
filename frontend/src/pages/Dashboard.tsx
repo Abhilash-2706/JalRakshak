@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Droplet, Bell, LogOut, Plus, FileText, CheckCircle, Clock, AlertCircle } from 'lucide-react';
 
-const API = 'http://localhost:5000/api';
+const API = 'https://jalrakshak-backend-of8v.onrender.com/api';
 
 const STATUS_COLOR: Record<string, string> = {
   SUBMITTED: 'bg-gray-100 text-gray-700',
