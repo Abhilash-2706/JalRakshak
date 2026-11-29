@@ -2,8 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, CheckCircle, Clock, Wrench, AlertCircle, Droplet } from 'lucide-react';
 
-const API = 'http://localhost:5000/api';
-
+const API = 'https://jalrakshak-backend-of8v.onrender.com/api';
 const STATUS_STEPS = [
   { key: 'SUBMITTED', label: 'Report Submitted', icon: CheckCircle },
   { key: 'UNDER_REVIEW', label: 'Under Review', icon: Search },
