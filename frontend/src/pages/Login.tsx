@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Droplet, Eye, EyeOff } from 'lucide-react';
 
-const API = 'http://localhost:5000/api';
+const API = 'https://jalrakshak-backend-of8v.onrender.com/api';
 
 export default function Login() {
   const [email, setEmail] = useState('');
